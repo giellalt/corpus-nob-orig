@@ -80,7 +80,7 @@
     <xsl:variable name="place" select="''"/>
 
     <!-- Automatically filled in by CorpusTools -->
-    <xsl:variable name="genre" select="'ficti'"/>
+    <xsl:variable name="genre" select="'news'"/>
 
     <xsl:variable name="collection" select="''"/>
 
@@ -126,7 +126,7 @@
         * standard:     a usual doc, meant to be used as part of the standard corpus
         * unsupported:  document that cannot be converted by our conversion tools
     -->
-    <xsl:variable name="conversion_status" select="'goldstandard'"/>
+    <xsl:variable name="conversion_status" select="'correct'"/>
     <!-- Valid values are complete and uncomplete -->
     <xsl:variable name="metadata" select="'uncomplete'"/>
     <!-- Automatically filled in by CorpusTools -->

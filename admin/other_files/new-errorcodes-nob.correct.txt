@@ -1,0 +1,2 @@
+redup = "det var ingen ingen hjemme", here ingen is duplicate. Note that "det var det det gjaldt" is not wrong, "det" having different meanings.
+
